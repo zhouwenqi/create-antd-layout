@@ -13,17 +13,17 @@ const inquirer_1 = __importDefault(require("inquirer"));
 const degit_1 = __importDefault(require("degit"));
 const TEMPLATES = [
     {
-        name: "SPA + Vite (Simple)",
+        name: "adminui-simple",
         value: "antd-layout-vite-simple",
         type: "local",
     },
     {
-        name: "SPA + Vite (I18n)",
+        name: "adminui-max",
         value: "antd-layout-vite-max",
         type: "local",
     },
     {
-        name: "SPA + Vite (I18n + Skin)",
+        name: "adminui-pro",
         value: "antd-layout-pro",
         type: "remote",
         repo: "https://github.com/zhouwenqi/adminui-demo-antd-layout-pro.git",
