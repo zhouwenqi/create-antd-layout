@@ -2,18 +2,18 @@
 # yarn lockfile v1
 
 
-"@adminui-dev/antd-layout@^1.9.6":
-  version "1.9.6"
-  resolved "https://registry.npmjs.org/@adminui-dev/antd-layout/-/antd-layout-1.9.6.tgz"
-  integrity sha512-xwf1pwo0rP3IqrxuMVtAYglE+UJ1PQPrQNuRGMnoaoGvCYracf0N6ffoCv5aLvBodbJK/6xhOEKchCXym2+XnA==
+"@adminui-dev/antd-layout@^1.9.9":
+  version "1.9.9"
+  resolved "https://registry.npmjs.org/@adminui-dev/antd-layout/-/antd-layout-1.9.9.tgz"
+  integrity sha512-mjJrSZ7JG0SMRyUf33Fr0BmdcgzDEEcjUasUABRPSubHnoGZcZN+f81EDu+s1HZitLACqpaofFUEbdwLy6Fn0A==
   dependencies:
-    "@adminui-dev/layout" "1.3.5"
+    "@adminui-dev/layout" "1.3.6"
     tslib "^2.6.0"
 
-"@adminui-dev/layout@1.3.5":
-  version "1.3.5"
-  resolved "https://registry.npmjs.org/@adminui-dev/layout/-/layout-1.3.5.tgz"
-  integrity sha512-17nTKz8adK98RsgPq7r43Kv7QeovIEWqlysgsLaHHnPnKd/wgMDrr4TISmfbXvjGS3ox0Tn68/NbMGtteyYIyQ==
+"@adminui-dev/layout@1.3.6":
+  version "1.3.6"
+  resolved "https://registry.npmjs.org/@adminui-dev/layout/-/layout-1.3.6.tgz"
+  integrity sha512-c2P7Mu9sF20LKo2Qubm3v8e608sNgdvHqANq0dX+kAYSFnWpuO/nXdVF6RBjTlRa7o21lEu2Z8zfB3s+o6HGhg==
   dependencies:
     tslib "^2.6.0"
 
