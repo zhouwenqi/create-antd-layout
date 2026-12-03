@@ -35,12 +35,13 @@ const TEMPLATES: TemplateOption[] = [
   },
 ];
 
-type PackageManager = 'npm' | 'yarn' | 'pnpm';
+type PackageManager = 'npm' | 'yarn' | 'pnpm' | 'bun';
 
 const PACKAGE_MANAGERS: { name: string; value: PackageManager }[] = [
   { name: 'npm', value: 'npm' },
   { name: 'yarn', value: 'yarn' },
   { name: 'pnpm', value: 'pnpm' },
+  { name: 'bun', value: 'bun' },
 ];
 
 async function detectPackageManager(): Promise<PackageManager> {
@@ -61,8 +62,9 @@ async function runInstall(packageManager: PackageManager, cwd: string): Promise<
   const installSpinner = ora(`Installing dependencies with ${packageManager}...`).start();
   const commands: Record<PackageManager, string[]> = {
     npm: ['install'],
-    yarn: [],
+    yarn: ['install'],
     pnpm: ['install'],
+    bun: ['install'],
   };
   try {
     await execa(packageManager, commands[packageManager], {
@@ -161,6 +163,8 @@ async function initProject(projectDir: string) {
 
     await runInstall(packageManager, targetDir);
 
+    const runLogs = packageManager === 'yarn' || packageManager === 'bun' ? `${packageManager} dev` : `${packageManager} run dev`;
+
     console.log(chalk.green(`
 ✅ Project created successfully!`));
     console.log(`
@@ -168,13 +172,13 @@ async function initProject(projectDir: string) {
     console.log(`
 🚀 To start:`);
     console.log(`   cd ${projectDir}`);
-    console.log(`   ${packageManager === 'yarn' ? 'yarn dev' : `${packageManager} run dev`}`);
+    console.log(`   ${runLogs}`);
 
     try {
-        if (packageManager === 'yarn') {
-        await execa('yarn', ['dev'], { cwd: targetDir, stdio: 'inherit' });
+        if (packageManager === 'yarn' || packageManager==='bun') {
+          await execa(packageManager, ['dev'], { cwd: targetDir, stdio: 'inherit' });
         } else {
-        await execa(packageManager, ['run', 'dev'], { cwd: targetDir, stdio: 'inherit' });
+          await execa(packageManager, ['run', 'dev'], { cwd: targetDir, stdio: 'inherit' });
         }
     } catch (error) {
         process.exit(0);

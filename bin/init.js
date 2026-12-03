@@ -33,6 +33,7 @@ const PACKAGE_MANAGERS = [
     { name: 'npm', value: 'npm' },
     { name: 'yarn', value: 'yarn' },
     { name: 'pnpm', value: 'pnpm' },
+    { name: 'bun', value: 'bun' },
 ];
 async function detectPackageManager() {
     try {
@@ -53,8 +54,9 @@ async function runInstall(packageManager, cwd) {
     const installSpinner = (0, ora_1.default)(`Installing dependencies with ${packageManager}...`).start();
     const commands = {
         npm: ['install'],
-        yarn: [],
+        yarn: ['install'],
         pnpm: ['install'],
+        bun: ['install'],
     };
     try {
         await (0, execa_1.execa)(packageManager, commands[packageManager], {
@@ -145,6 +147,7 @@ async function initProject(projectDir) {
     ]);
     const packageManager = pmAnswer.packageManager;
     await runInstall(packageManager, targetDir);
+    const runLogs = packageManager === 'yarn' || packageManager === 'bun' ? `${packageManager} dev` : `${packageManager} run dev`;
     console.log(chalk_1.default.green(`
 ✅ Project created successfully!`));
     console.log(`
@@ -152,10 +155,10 @@ async function initProject(projectDir) {
     console.log(`
 🚀 To start:`);
     console.log(`   cd ${projectDir}`);
-    console.log(`   ${packageManager === 'yarn' ? 'yarn dev' : `${packageManager} run dev`}`);
+    console.log(`   ${runLogs}`);
     try {
-        if (packageManager === 'yarn') {
-            await (0, execa_1.execa)('yarn', ['dev'], { cwd: targetDir, stdio: 'inherit' });
+        if (packageManager === 'yarn' || packageManager === 'bun') {
+            await (0, execa_1.execa)(packageManager, ['dev'], { cwd: targetDir, stdio: 'inherit' });
         }
         else {
             await (0, execa_1.execa)(packageManager, ['run', 'dev'], { cwd: targetDir, stdio: 'inherit' });
