@@ -1,4 +1,4 @@
 allowBuilds:
   esbuild: set this to true or false
 minimumReleaseAgeExclude:
-  - '@adminui-dev/antd-layout@1.12.1'
+  - '@adminui-dev/antd-layout@1.12.1 || 2.0.1'
