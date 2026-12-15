@@ -23,6 +23,11 @@ const TEMPLATES = [
         type: "local",
     },
     {
+        name: "adminui-router",
+        value: "antd-layout-vite-router",
+        type: "local",
+    },
+    {
         name: "adminui-pro",
         value: "antd-layout-pro",
         type: "remote",

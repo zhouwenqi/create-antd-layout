@@ -30,6 +30,10 @@ const footerStyles:React.CSSProperties = {
     textAlign:"right"
 }
 
+/**
+ * This is just a page demo
+ * @returns 
+ */
 export default function(){
     const { token } = useToken()
     const { setLayoutConfig } = useConfigAction()

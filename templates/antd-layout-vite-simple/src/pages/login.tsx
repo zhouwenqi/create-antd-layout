@@ -21,7 +21,7 @@ const boxStyles:React.CSSProperties = {
 }
 
 /**
- * This is just a casual demo
+ * This is just a page demo
  * @returns 
  */
 export default function Login(){

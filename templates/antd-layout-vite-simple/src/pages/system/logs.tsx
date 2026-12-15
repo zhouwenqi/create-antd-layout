@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Button, Flex, Timeline } from 'antd';
 
 /**
- * This is just a casual demo
+ * This is just a page demo
  * @returns 
  */
 export default function(){

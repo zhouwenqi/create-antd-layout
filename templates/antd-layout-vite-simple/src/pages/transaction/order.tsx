@@ -2,7 +2,7 @@ import { Button, Result } from 'antd';
 import { Container } from '@adminui-dev/antd-layout';
 
 /**
- * This is just a casual demo
+ * This is just a page demo
  * @returns 
  */
 export default function(){

@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@adminui-dev/antd-layout':
-        specifier: ^2.0.1
-        version: 2.0.1(@ant-design/colors@7.2.1)(antd@6.2.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(nprogress@0.2.0)(react-dom@19.2.3(react@19.2.3))(react-intl@8.1.1(@types/react@19.2.9)(react@19.2.3)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
+        specifier: ^2.0.3
+        version: 2.0.3(@ant-design/colors@7.2.1)(antd@6.2.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(nprogress@0.2.0)(react-dom@19.2.3(react@19.2.3))(react-intl@8.1.1(@types/react@19.2.9)(react@19.2.3)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@ant-design/colors':
         specifier: ^7.2.1
         version: 7.2.1
@@ -78,8 +78,8 @@ importers:
 
 packages:
 
-  '@adminui-dev/antd-layout@2.0.1':
-    resolution: {integrity: sha512-U3jZykoUmdirHvhKM9HOBZ3JzTb26WKxXMJmt4omF4whYwt0A/3brYH/N5ppcWrrRFqZxTTqA5ppAmDdAcnLZw==}
+  '@adminui-dev/antd-layout@2.0.3':
+    resolution: {integrity: sha512-oBxfNZ/zASWogCfu0vVUaYYGOX9HcDgwCMNlm+gADf/6d4Pkl2GlI8FA+LquBwqehL+shCyHDRsoV40f77FhrA==}
     engines: {node: '>=22'}
     peerDependencies:
       '@ant-design/colors': '>=7.2.1'
@@ -1589,7 +1589,7 @@ packages:
 
 snapshots:
 
-  '@adminui-dev/antd-layout@2.0.1(@ant-design/colors@7.2.1)(antd@6.2.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(nprogress@0.2.0)(react-dom@19.2.3(react@19.2.3))(react-intl@8.1.1(@types/react@19.2.9)(react@19.2.3)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)':
+  '@adminui-dev/antd-layout@2.0.3(@ant-design/colors@7.2.1)(antd@6.2.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(nprogress@0.2.0)(react-dom@19.2.3(react@19.2.3))(react-intl@8.1.1(@types/react@19.2.9)(react@19.2.3)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@adminui-dev/layout': 1.4.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@ant-design/colors': 7.2.1

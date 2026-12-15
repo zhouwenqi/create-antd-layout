@@ -100,7 +100,7 @@ const onChange: TableProps<DataType>['onChange'] = (pagination, filters, sorter,
 };
 
 /**
- * This is just a casual demo
+ * This is just a page demo
  * @returns 
  */
 export default function(){

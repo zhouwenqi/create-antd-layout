@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@adminui-dev/antd-layout@^2.0.1":
-  version "2.0.1"
-  resolved "https://registry.npmjs.org/@adminui-dev/antd-layout/-/antd-layout-2.0.1.tgz"
-  integrity sha512-U3jZykoUmdirHvhKM9HOBZ3JzTb26WKxXMJmt4omF4whYwt0A/3brYH/N5ppcWrrRFqZxTTqA5ppAmDdAcnLZw==
+"@adminui-dev/antd-layout@^2.0.3":
+  version "2.0.3"
+  resolved "https://registry.npmjs.org/@adminui-dev/antd-layout/-/antd-layout-2.0.3.tgz"
+  integrity sha512-oBxfNZ/zASWogCfu0vVUaYYGOX9HcDgwCMNlm+gADf/6d4Pkl2GlI8FA+LquBwqehL+shCyHDRsoV40f77FhrA==
   dependencies:
     "@adminui-dev/layout" "1.4.3"
     tslib "^2.6.0"

@@ -1,6 +1,6 @@
 {
   "name": "create-antd-layout",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "this is create project for @adminui-dev/antd-layout's template proejct",
   "keywords": [
     "create-antd-layout",
@@ -16,7 +16,9 @@
   },
   "files": [
     "bin",
-    "templates"
+    "templates",
+    "README.md",
+    "LICENSE"
   ],
   "repository": {
     "type": "git",
