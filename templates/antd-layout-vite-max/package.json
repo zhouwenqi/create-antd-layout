@@ -1,5 +1,5 @@
 {
-  "name": "adminui-demo-antd-layout-simple",
+  "name": "adminui-demo-antd-layout-max",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,13 +8,15 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
-  },  
+  },
   "dependencies": {
     "@adminui-dev/antd-layout": "^2.0.3",
     "@ant-design/colors": "^7.2.1",
-    "@ant-design/icons": "^6.1.0",
-    "nprogress": "^0.2.0",
     "antd": "^6.1.1",
+    "dayjs": "^1.11.19",
+    "echarts": "^5.6.0",
+    "lucide-react": "^0.562.0",
+    "nprogress": "^0.2.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-intl": "^8.0.4",
@@ -23,9 +25,9 @@
   "devDependencies": {
     "@eslint/js": "^9.39.1",
     "@types/node": "^24.10.1",
+    "@types/nprogress": "^0.2.3",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",
-    "@types/nprogress": "^0.2.3",
     "@vitejs/plugin-react": "^5.1.1",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
