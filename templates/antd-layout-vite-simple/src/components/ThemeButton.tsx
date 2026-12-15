@@ -10,6 +10,7 @@ import { useConfigAction, useConfigState, type Theme } from "@adminui-dev/antd-l
 function ThemeButton(){
     const { layoutConfig } = useConfigState()
     const { setLayoutConfig } = useConfigAction()
+    
     let icon = <LaptopOutlined />
     let t:Theme = "system"
     switch(layoutConfig.theme){
@@ -30,6 +31,4 @@ function ThemeButton(){
         <Button title={t} type="text" icon={icon} onClick={()=>{setLayoutConfig({...layoutConfig,theme:t})}}></Button>
     )
 }
-
-
 export {ThemeButton}

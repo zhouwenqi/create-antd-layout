@@ -1,5 +1,5 @@
 import { LazyPage } from "@adminui-dev/antd-layout"
-import { createBrowserRouter,redirect } from "react-router-dom"
+import { createBrowserRouter,redirect } from "react-router"
 
 const DashboardLayout = LazyPage(()=>import("@/layouts"))
 const LoginPage = LazyPage(()=>import("@/pages/login"))
