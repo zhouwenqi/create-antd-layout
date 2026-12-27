@@ -8,9 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
-  },  
+  },
   "dependencies": {
-    "@adminui-dev/antd-layout": "^2.0.9",
+    "@adminui-dev/antd-layout": "^2.1.1",
     "@ant-design/colors": "^7.2.1",
     "@ant-design/icons": "^6.1.0",
     "nprogress": "^0.2.0",
