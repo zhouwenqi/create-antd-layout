@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@adminui-dev/antd-layout':
-        specifier: ^2.1.1
-        version: 2.1.1(@ant-design/colors@7.2.1)(antd@6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^2.1.6
+        version: 2.1.6(@ant-design/colors@7.2.1)(antd@6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ant-design/colors':
         specifier: ^7.2.1
         version: 7.2.1
@@ -78,8 +78,8 @@ importers:
 
 packages:
 
-  '@adminui-dev/antd-layout@2.1.1':
-    resolution: {integrity: sha512-K9xbsadJB4TP5tcdbvd/XyTEugCjv9YKTPDN/gcJIGPkmHKLBBewWrVgCZZVF7h8eLzKzEJwMdI/207ZjUo2fQ==}
+  '@adminui-dev/antd-layout@2.1.6':
+    resolution: {integrity: sha512-XlICCwgVraeZetvsfprstDrZDKIKiTffBkWLwHlnrnY6XaDK5pgtubUjChuUB0a8UIvEnC6gW2O6BzMcU8S/ZQ==}
     engines: {node: '>=22'}
     peerDependencies:
       '@ant-design/colors': '>=7.2.1'
@@ -471,8 +471,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@isaacs/nonrecursive-glob-match@1.1.11':
-    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1214,8 +1214,8 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  fast-deep-equal@3.1.3:
-    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+  fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
 
   fast-json-stable-stringify@2.1.0:
     resolution: {integrity: sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw==}
@@ -1360,8 +1360,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  minimatch@11.0.23:
-    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
+  minimatch@11.0.28:
+    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -1635,7 +1635,7 @@ packages:
 
 snapshots:
 
-  '@adminui-dev/antd-layout@2.1.1(@ant-design/colors@7.2.1)(antd@6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@adminui-dev/antd-layout@2.1.6(@ant-design/colors@7.2.1)(antd@6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@adminui-dev/layout': 1.4.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ant-design/colors': 7.2.1
@@ -2004,7 +2004,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@isaacs/nonrecursive-glob-match@1.1.11': {}
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2572,7 +2572,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3(supports-color@7.2.0)
-      minimatch: 11.0.23
+      minimatch: 11.0.28
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -2618,7 +2618,7 @@ snapshots:
 
   ajv@6.15.1:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
@@ -2838,7 +2838,7 @@ snapshots:
       espree: 10.4.0
       esquery: 1.7.0
       esutils: 2.0.3
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       file-entry-cache: 8.0.0
       find-up: 5.0.0
       glob-parent: 6.0.2
@@ -2871,7 +2871,7 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  fast-deep-equal@3.1.3: {}
+  fast-deep-equal@3.1.5: {}
 
   fast-json-stable-stringify@2.1.0: {}
 
@@ -2989,9 +2989,9 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  minimatch@11.0.23:
+  minimatch@11.0.28:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.11
+      '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.6
 
   minimatch@3.1.5:
