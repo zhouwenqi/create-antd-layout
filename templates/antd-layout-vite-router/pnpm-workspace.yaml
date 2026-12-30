@@ -2,5 +2,5 @@ allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
   - '@adminui-dev/antd-router@0.2.0 || 0.2.1 || 0.2.3'
-  - '@adminui-dev/antd-layout@2.0.4 || 2.0.7 || 2.0.9 || 2.1.1 || 2.1.6'
+  - '@adminui-dev/antd-layout@2.0.4 || 2.0.7 || 2.0.9 || 2.1.1 || 2.1.6 || 2.1.7'
   - '@adminui-dev/layout@1.4.4'
